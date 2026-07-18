@@ -19,7 +19,29 @@
       "token_url": "https://api.figma.com/v1/oauth/token",
       "client_id": "",
       "client_secret": "",
-      "redirect_uri": "http://localhost:3000/callback",
+      "redirect_uri": "http://localhost:1984/callback",
+      "connect_fields": [
+        {
+          "key": "client_id",
+          "label": "Figma OAuth Client ID",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "client_secret",
+          "label": "Figma OAuth Client Secret",
+          "type": "password",
+          "required": false,
+          "help_text": "Optional for PKCE public clients."
+        },
+        {
+          "key": "redirect_uri",
+          "label": "OAuth Redirect URI",
+          "type": "url",
+          "required": true,
+          "placeholder": "http://localhost:1984/callback"
+        }
+      ],
       "scopes": [
         "file_content:read"
       ],
