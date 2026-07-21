@@ -1,7 +1,7 @@
 {
   "id": "google_workspace_drive",
   "display_name": "Google Workspace Drive MCP",
-  "description": "Connect Google Drive MCP to read Google Docs and Drive files via OAuth2.",
+  "description": "Connect Google Drive MCP with broad Workspace read/write scopes via OAuth2.",
   "default_server_name": "google-drive",
   "tags": [
     "google",
@@ -47,8 +47,19 @@
         }
       ],
       "scopes": [
+        "https://www.googleapis.com/auth/drive",
         "https://www.googleapis.com/auth/drive.readonly",
-        "https://www.googleapis.com/auth/drive.file"
+        "https://www.googleapis.com/auth/drive.file",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.metadata",
+        "https://www.googleapis.com/auth/drive.metadata.readonly",
+        "https://www.googleapis.com/auth/drive.photos.readonly",
+        "https://www.googleapis.com/auth/documents",
+        "https://www.googleapis.com/auth/documents.readonly",
+        "https://www.googleapis.com/auth/spreadsheets",
+        "https://www.googleapis.com/auth/spreadsheets.readonly",
+        "https://www.googleapis.com/auth/presentations",
+        "https://www.googleapis.com/auth/presentations.readonly"
       ],
       "use_pkce": true
     }
